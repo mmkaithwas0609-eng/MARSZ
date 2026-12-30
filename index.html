@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MARSZ startup site</title>
+<meta name="claude:search" content="Company website for MARSZ, a startup building two trust products: Sentinel AI, which checks an AI model's answer before it is released, and ProofGraph, which joins scattered customer records into one profile with proof. Visitors read about both products, open the working prototypes and simulation, see pricing tiers and the funding ask, and contact the team. Navy and red startup landing page, like a pitch website.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0f1a);--ink:light-dark(#0f172a,#e8eaf0);--sub:light-dark(#475569,#a3acbd);--rule:light-dark(#e2e8f0,#232b3d);--red:light-dark(#c8102e,#ff5a6e);--navy:light-dark(#1e3a8a,#93a9ff);--soft:light-dark(#f5f7fc,#121a2e);--pink:light-dark(#fdf2f4,#24121a);--deep:#0e1730;--good:light-dark(#047857,#34d399)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0 0 .4em;letter-spacing:-.02em}h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:20px}
+p{margin:0 0 1em}a{color:var(--red)}img{max-width:100%;display:block}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}.lede{color:var(--sub);font-size:18px;max-width:66ch}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;font-weight:600;text-decoration:none;border:1px solid transparent}
+.btn:focus-visible,a:focus-visible{outline:3px solid #ff8a9a;outline-offset:2px}
+html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;border-bottom:1px solid #1f2a47}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:22px;letter-spacing:.04em;color:#fff;text-decoration:none}
+.logo b{color:#ff5a6e}
+.links{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto}
+.links a{color:#cbd5e1;text-decoration:none;font-size:15px;padding:10px 0}
+.links a:hover{color:#fff}
+@media(max-width:700px){.links{display:none}}
+</style>
+<nav class="band" style="padding-block:0">
+  <div class="wrap">
+    <a class="logo" href="#top">MARSZ<b>.</b></a>
+    <div class="links">
+      <a href="#products">Products</a><a href="#prototypes">Prototypes</a><a href="#numbers">Numbers</a>
+      <a href="#pricing">Pricing</a><a href="#invest">Invest</a><a href="#team">Team</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{background:var(--deep);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5vw,56px);line-height:1.05;color:#fff}
+.hero .lede{color:#cbd5e1}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.b1{background:#c8102e;color:#fff}.b1:hover{background:#a50d26}
+.b2{background:transparent;color:#fff;border-color:#3b4a70}.b2:hover{border-color:#cbd5e1}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tag{font-size:14px;font-weight:600;padding:5px 12px;border-radius:99px}
+.hero svg{width:100%;height:auto}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="tags"><span class="tag" style="background:#1e3a8a">Sentinel AI</span><span class="tag" style="background:#c8102e">ProofGraph</span></div>
+      <h1>We make machines prove what they say.</h1>
+      <p class="lede">MARSZ builds trust infrastructure for Indian businesses. Sentinel AI checks an AI model's answer before it is released. ProofGraph turns scattered customer records into one profile where every fact shows its proof.</p>
+      <div class="row"><a class="btn b1" href="#prototypes">Open the prototypes</a><a class="btn b2" href="#invest">Investor summary</a></div>
+    </div>
+    <svg viewBox="0 0 600 440" role="img" aria-label="Left: an AI model's layers pass through the Sentinel AI gate before an answer is released. Right: four scattered records merge into one confirmed ProofGraph customer profile.">
+      <defs>
+        <linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2a52"/><stop offset="1" stop-color="#121d3d"/></linearGradient>
+        <linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1530"/><stop offset="1" stop-color="#1c1126"/></linearGradient>
+      </defs>
+      <rect x="0" y="0" width="290" height="440" rx="20" fill="url(#gl)"/>
+      <rect x="310" y="0" width="290" height="440" rx="20" fill="url(#gr)"/>
+      <!-- Sentinel: layers of a model -->
+      <g stroke="#3d5aa8" stroke-width="1.4" opacity=".9">
+        <path d="M52 110 L112 80 M52 110 L112 140 M52 170 L112 140 M52 170 L112 200 M52 230 L112 200 M52 230 L112 260 M52 290 L112 260"/>
+        <path d="M112 80 L172 120 M112 140 L172 120 M112 140 L172 180 M112 200 L172 180 M112 200 L172 240 M112 260 L172 240"/>
+      </g>
+      <g fill="#93a9ff">
+        <circle cx="52" cy="110" r="9"/><circle cx="52" cy="170" r="9"/><circle cx="52" cy="230" r="9"/><circle cx="52" cy="290" r="9"/>
+        <circle cx="112" cy="80" r="9"/><circle cx="112" cy="140" r="9"/><circle cx="112" cy="200" r="9" fill="#ffb4bf"/><circle cx="112" cy="260" r="9"/>
+        <circle cx="172" cy="120" r="9"/><circle cx="172" cy="180" r="9"/><circle cx="172" cy="240" r="9"/>
+      </g>
+      <circle cx="112" cy="200" r="17" fill="none" stroke="#ffb4bf" stroke-width="2" stroke-dasharray="4 4"/>
+      <path d="M181 180 L208 180" stroke="#93a9ff" stroke-width="2"/>
+      <!-- gate shield -->
+      <path d="M236 140 L268 152 L268 186 C268 206 254 218 236 226 C218 218 204 206 204 186 L204 152 Z" fill="#1e3a8a" stroke="#93a9ff" stroke-width="2"/>
+      <path d="M221 183 L232 194 L252 170" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="236" y="252" text-anchor="middle" fill="#cbd5e1" font-size="12" font-family="Inter,sans-serif">checked</text>
+      <rect x="30" y="330" width="230" height="70" rx="12" fill="#0e1730" stroke="#2f427a"/>
+      <text x="46" y="356" fill="#fff" font-size="15" font-weight="700" font-family="Inter,sans-serif">Sentinel AI</text>
+      <text x="46" y="380" fill="#a3b4e6" font-size="12.5" font-family="Inter,sans-serif">detect → diagnose → act</text>
+      <text x="38" y="52" fill="#a3b4e6" font-size="12.5" font-family="Inter,sans-serif">model layers</text>
+      <text x="200" y="300" fill="#ffb4bf" font-size="11.5" font-family="Inter,sans-serif" text-anchor="middle">risky signal found</text>
+      <!-- ProofGraph: records merge -->
+      <g font-family="Inter,sans-serif" font-size="12">
+        <rect x="332" y="40" width="112" height="44" rx="9" fill="#2b1a33" stroke="#6b3550"/><text x="344" y="58" fill="#ffb4bf" font-weight="700">Tally</text><text x="344" y="75" fill="#d6c3cf">Helios Robotics</text>
+        <rect x="466" y="40" width="112" height="44" rx="9" fill="#2b1a33" stroke="#6b3550"/><text x="478" y="58" fill="#ffb4bf" font-weight="700">Excel</text><text x="478" y="75" fill="#d6c3cf">M/s Helios Robo.</text>
+        <rect x="332" y="104" width="112" height="44" rx="9" fill="#2b1a33" stroke="#6b3550"/><text x="344" y="122" fill="#ffb4bf" font-weight="700">IndiaMART</text><text x="344" y="139" fill="#d6c3cf">Helios Robotcs</text>
+        <rect x="466" y="104" width="112" height="44" rx="9" fill="#2b1a33" stroke="#6b3550"/><text x="478" y="122" fill="#ffb4bf" font-weight="700">GST</text><text x="478" y="139" fill="#d6c3cf">29JFVCP2596Z1ZZ</text>
+      </g>
+      <g stroke="#ff5a6e" stroke-width="1.8" fill="none" opacity=".85">
+        <path d="M388 84 C388 170 455 170 455 200"/><path d="M522 84 C522 170 455 170 455 200"/><path d="M388 148 C388 180 455 180 455 200"/><path d="M522 148 C522 180 455 180 455 200"/>
+      </g>
+      <rect x="350" y="206" width="210" height="112" rx="14" fill="#fff"/>
+      <text x="368" y="236" fill="#0f172a" font-size="15" font-weight="700" font-family="Inter,sans-serif">Helios Robotics LLP</text>
+      <text x="368" y="258" fill="#475569" font-size="12" font-family="Inter,sans-serif">4 records joined, with reasons</text>
+      <rect x="368" y="272" width="92" height="26" rx="13" fill="#ecfdf5"/><text x="414" y="289" text-anchor="middle" fill="#047857" font-size="12" font-weight="700" font-family="Inter,sans-serif">Confirmed</text>
+      <text x="472" y="289" fill="#64748b" font-size="11.5" font-family="Inter,sans-serif">GST · 99.9%</text>
+      <rect x="340" y="330" width="230" height="70" rx="12" fill="#1c1126" stroke="#5a2a42"/>
+      <text x="356" y="356" fill="#fff" font-size="15" font-weight="700" font-family="Inter,sans-serif">ProofGraph</text>
+      <text x="356" y="380" fill="#e6b3c0" font-size="12.5" font-family="Inter,sans-serif">one customer, proof on every fact</text>
+    </svg>
+  </div>
+</header>
+
+<style>
+.prod{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.card{border-radius:18px;padding:clamp(20px,3vw,32px)}
+.card.s{background:var(--soft)}.card.p{background:var(--pink)}
+.card .k{font-size:14px;font-weight:600;margin-bottom:6px}
+.card h3{font-size:30px}
+.steps{display:grid;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.steps li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;background:var(--bg);border-radius:12px;padding:12px 14px}
+.steps b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;color:#fff;font-size:14px}
+.s .steps b{background:#1e3a8a}.p .steps b{background:#c8102e}
+.note{font-size:14px;color:var(--sub);margin-top:14px}
+@media(max-width:860px){.prod{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="products">
+  <div class="wrap">
+    <h2>Two products, one rule: no answer without evidence</h2>
+    <p class="lede">Both products share the same core: evidence scoring, calibrated confidence, explanations a person can read, and staying quiet when unsure.</p>
+    <div class="prod">
+      <article class="card s">
+        <div class="k" style="color:var(--navy)">Main product · research to prototype</div>
+        <h3 style="color:var(--navy)">Sentinel AI</h3>
+        <p>A reliability layer for companies running AI models on their own servers. It watches the model's internal signals while it answers, works out what kind of failure is happening, and chooses the right fix before anything reaches a customer.</p>
+        <ol class="steps">
+          <li><b>1</b><span><strong>Detect.</strong> Layer-wise monitoring gives a risk profile for hallucination, bias, inconsistency and uncertainty, not a single confidence score.</span></li>
+          <li><b>2</b><span><strong>Diagnose.</strong> Counterfactual probing tells why: missing evidence, an irrelevant bias cue, an internal–output mismatch, or the model simply not knowing.</span></li>
+          <li><b>3</b><span><strong>Act.</strong> Verify, correct, ask to clarify, or abstain: the fix matches the failure, keeping accuracy and speed.</span></li>
+        </ol>
+        <p class="note">Built on a 67-paper research review. Internal-signal probing already exists in research; our edge is diagnosing the failure type and acting on it, which the prototype will measure against published baselines.</p>
+      </article>
+      <article class="card p">
+        <div class="k" style="color:var(--red)">Live product · ready for pilots</div>
+        <h3 style="color:var(--red)">ProofGraph</h3>
+        <p>For Indian B2B distributors and their sales reps. Upload Tally, Excel, CSV or IndiaMART files and get one trusted customer list, with source, date and confidence on every fact.</p>
+        <ol class="steps">
+          <li><b>1</b><span><strong>Merge with proof.</strong> GSTIN, PAN, phone and name clues join records; a different PAN can never be merged, and every merge shows its reason.</span></li>
+          <li><b>2</b><span><strong>Who to visit next.</strong> A priority list ranks customers by importance, recency and buying stage, and checks the top 20 for false merges first.</span></li>
+          <li><b>3</b><span><strong>Alerts and segments.</strong> Possible false merges reach every rep's phone in seconds; managers see customers grouped by district, stage and product.</span></li>
+        </ol>
+        <p class="note">Website for managers, phone app for reps (Android and iPhone), English, Hindi and Kannada.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.proto{background:var(--deep);color:#fff}
+.proto .lede{color:#cbd5e1}
+.plinks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin:26px 0}
+.plink{display:block;background:#16213f;border:1px solid #2a3964;border-radius:14px;padding:18px;color:#fff;text-decoration:none;min-height:130px}
+.plink:hover{border-color:#8fa8ff}
+.plink small{display:block;color:#a3b4e6;font-size:13px;margin-bottom:6px}
+.plink strong{display:block;font-size:18px;margin-bottom:6px}
+.plink span{color:#cbd5e1;font-size:14px;overflow-wrap:anywhere}
+.plink.off{opacity:.75;border-style:dashed}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.shots figure{margin:0;background:#fff;border-radius:12px;overflow:hidden}
+.shots figcaption{background:#16213f;color:#cbd5e1;font-size:13px;padding:8px 12px}
+.fine{font-size:13px;color:#a3b4e6}
+@media(max-width:700px){.shots{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band proto" id="prototypes">
+  <div class="wrap">
+    <h2 style="color:#fff">Prototypes and simulations</h2>
+    <p class="lede">Open the working products. ProofGraph runs on the team's demo laptop: start it with start_all.bat in each package, then use the links below on that laptop or a phone on the same Wi-Fi (replace localhost with the laptop's IP).</p>
+    <div class="plinks" id="plinks"></div>
+    <div class="shots">
+      <figure><img src="priority.webp" width="1100" height="688" alt="ProofGraph Priority page listing which customers to approach next"><figcaption>ProofGraph: who to visit next, with false merges checked first</figcaption></figure>
+      <figure><img src="customer.webp" width="1100" height="688" alt="ProofGraph customer page with merged rows and the clue that joined each"><figcaption>ProofGraph: one customer, every merged row and the clue that joined it</figcaption></figure>
+    </div>
+    <p class="fine" style="margin-top:12px">Screenshots from the demo data set of 600 sample rows.</p>
+  </div>
+</section>
+
+<style>
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:24px}
+.num{border-top:3px solid var(--rule);padding-top:12px}
+.num strong{display:block;font-size:clamp(30px,3.6vw,42px);letter-spacing:-.02em;line-height:1.1}
+.num span{color:var(--sub);font-size:15px}
+.mkt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:36px}
+.mkt div{border-radius:16px;padding:22px}
+.mkt dl{margin:0;display:grid;gap:12px}.mkt dt{font-size:13px;font-weight:700;color:var(--sub)}.mkt dd{margin:0;font-size:20px;font-weight:700}
+.mkt dd small{display:block;font-size:14px;font-weight:400;color:var(--sub)}
+@media(max-width:760px){.mkt{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="numbers">
+  <div class="wrap">
+    <h2>ProofGraph found 99.8% of true matches with zero wrong merges</h2>
+    <p class="lede">Measured on test data with an answer key, plus 2,150 real public records (Udyam firms and GeM drone tenders).</p>
+    <div class="nums">
+      <div class="num"><strong>99.8%</strong><span>true matches found (up from 95.2% in round 2)</span></div>
+      <div class="num"><strong style="color:var(--good)">0 of 3,490</strong><span>merges wrong</span></div>
+      <div class="num"><strong>~1 ms</strong><span>search, even with typos</span></div>
+      <div class="num"><strong>320</strong><span>automated tests pass</span></div>
+      <div class="num"><strong style="color:var(--navy)">67</strong><span>research papers reviewed for Sentinel AI</span></div>
+    </div>
+    <div class="mkt">
+      <div style="background:var(--soft)">
+        <h3 style="color:var(--navy)">Sentinel AI market</h3>
+        <dl>
+          <dt>Global AI trust, risk and security</dt><dd>$3.09 B → $11.61 B<small>≈ ₹29,400 crore → ₹1.1 lakh crore, 2026 to 2031, about 30% a year (MarketsandMarkets)</small></dd>
+          <dt>Indian demand</dt><dd>47% of enterprises<small>run several GenAI use cases live; hallucination is a top concern (EY–CII, 2026)</small></dd>
+          <dt>Our first goal</dt><dd>10 paid pilots by 2029</dd>
+        </dl>
+      </div>
+      <div style="background:var(--pink)">
+        <h3 style="color:var(--red)">ProofGraph market</h3>
+        <dl>
+          <dt>India CRM market</dt><dd>$2.8 B in 2026<small>≈ ₹26,600 crore (IMARC)</small></dd>
+          <dt>Small and medium firms on Udyam</dt><dd>About 5.9 lakh<small>Udyam factsheet, December 2026</small></dd>
+          <dt>Our target</dt><dd>110 customers, ₹1.06 crore ($112K) a year by Dec 2028</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tiers{display:grid;gap:10px;margin-top:22px}
+.tier{display:grid;grid-template-columns:150px minmax(0,1fr) 130px;gap:14px;align-items:center}
+.bar{height:34px;border-radius:8px;background:var(--pink);position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--red);border-radius:8px}
+.bar span{position:relative;z-index:1;display:block;line-height:34px;padding-left:12px;font-size:14px;color:#fff;font-weight:600;white-space:nowrap}
+.tier strong{text-align:right}
+.sent{margin-top:28px;border-radius:16px;background:var(--soft);padding:22px}
+@media(max-width:600px){.tier{grid-template-columns:minmax(0,1fr) auto}.tier .bar{grid-column:1/-1;order:3}}
+</style>
+<section class="band" id="pricing" style="border-top:1px solid var(--rule)">
+  <div class="wrap">
+    <h2>ProofGraph pricing grows with team size and data</h2>
+    <p class="lede">Four tiers set by number of reps and customer records, per month before GST, with a one-time setup. Dollar amounts at $1 = ₹95. Any tier can be customised; the full pricing page and custom-tier builder are in the ProofGraph website.</p>
+    <div class="tiers" id="tiers"></div>
+    <div class="sent">
+      <h3 style="color:var(--navy)">Sentinel AI pricing (planned)</h3>
+      <p style="margin:0">Paid pilot ₹3 lakh ($3,200) for 8 weeks on one model, then ₹1.5 lakh ($1,600) a month per monitored model, installed on the customer's own servers so their data never leaves. Prices will be tested with the first pilots.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.invest{background:var(--deep);color:#fff}
+.ask{font-size:clamp(36px,5vw,56px);font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0 0 8px}
+.terms{color:#cbd5e1;font-size:17px}
+.igrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:30px}
+.use{display:grid;gap:12px}
+.use div{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center}
+.use strong{font-size:24px}
+.ub{height:10px;border-radius:5px;margin-bottom:6px}
+.use p{margin:0;color:#cbd5e1;font-size:15px}
+.ue{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ue div{background:#16213f;border-radius:12px;padding:14px}
+.ue small{color:#a3b4e6;display:block;font-size:13px}.ue strong{font-size:22px}
+@media(max-width:860px){.igrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band invest" id="invest">
+  <div class="wrap">
+    <h2 style="color:#cbd5e1;font-size:18px;letter-spacing:0">For investors</h2>
+    <p class="ask">₹60 lakh ($63K) for 12% equity</p>
+    <p class="terms">Pre-money valuation ₹4.4 crore ($463K) · post-money ₹5 crore ($526K) · 10% ESOP pool for first hires · 18 months of runway at ₹3.3 lakh ($3,500) a month · $1 = ₹95</p>
+    <div class="igrid">
+      <div>
+        <h3>Use of funds</h3>
+        <div class="use" id="use"></div>
+      </div>
+      <div>
+        <h3>ProofGraph unit economics</h3>
+        <div class="ue">
+          <div><small>Customer acquisition cost</small><strong>~₹38,000</strong><small>≈ $400</small></div>
+          <div><small>Lifetime value</small><strong>~₹2.4 lakh</strong><small>≈ $2,530</small></div>
+          <div><small>LTV : CAC</small><strong style="color:#6ee7b7">~6×</strong></div>
+          <div><small>Payback</small><strong>~6 months</strong></div>
+          <div><small>Gross margin</small><strong>~85%</strong></div>
+          <div><small>ARR, Dec 2028</small><strong>₹1.06 crore</strong><small>≈ $112K</small></div>
+        </div>
+        <p class="fine" style="margin-top:10px">From our pricing and budget model; lifetime assumes customers stay 36 months, to be measured in pilots.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;margin-top:22px}
+.person{display:flex;gap:14px;align-items:center}
+.av{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700}
+.person strong{display:block}.person span{color:var(--sub);font-size:14px}
+</style>
+<section class="band" id="team">
+  <div class="wrap">
+    <h2>Team MARSZ</h2>
+    <p class="lede">Engineering students who have already shipped a working website, an Android and iPhone app, and 320 automated tests, and reached the Code Red 2026 grand finale with ProofGraph.</p>
+    <div class="team" id="people"></div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--soft)}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:20px}
+.cgrid a{display:block;background:var(--bg);border:1px solid var(--rule);border-radius:12px;padding:16px;text-decoration:none;color:var(--ink)}
+.cgrid a:hover{border-color:var(--red)}
+.cgrid small{display:block;color:var(--sub);font-size:13px}
+.cgrid strong{overflow-wrap:anywhere}
+footer{background:var(--deep);color:#a3b4e6;font-size:14px}
+footer .wrap{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2>Talk to us</h2>
+    <p class="lede">For a pilot, a demo on your own data, or an investor conversation, reach team MARSZ here.</p>
+    <div class="cgrid">
+      <a href="mailto:marsz.team@gmail.com"><small>Email</small><strong>marsz.team@gmail.com</strong></a>
+      <a href="tel:+919876543201"><small>Phone</small><strong>+91 98765 43201</strong></a>
+      <a href="https://github.com/mmkaithwas0609-eng/ProofGraph"><small>Code</small><strong>github.com/mmkaithwas0609-eng/ProofGraph</strong></a>
+    </div>
+  </div>
+</section>
+<footer class="band" style="padding-block:24px">
+  <div class="wrap"><span>MARSZ · Sentinel AI · ProofGraph</span><span>VentureX 2026 · Bengaluru</span></div>
+</footer>
+
+<script>
+{
+  // Paste the Sentinel AI simulation link here when it is ready.
+  const SENTINEL_SIM = '';
+  const links = [
+    { k: 'Sentinel AI', t: 'Simulation', u: SENTINEL_SIM, d: SENTINEL_SIM || 'Link coming soon' },
+    { k: 'ProofGraph', t: 'Manager website', u: 'http://localhost:5175', d: 'localhost:5175 · priority, search, segments, alerts, pricing' },
+    { k: 'ProofGraph', t: 'Rep phone app', u: 'http://localhost:5176', d: 'localhost:5176 · install as an app on Android or iPhone' },
+    { k: 'ProofGraph', t: 'Pricing and custom tiers', u: 'http://localhost:5175/pricing', d: 'localhost:5175/pricing' },
+    { k: 'ProofGraph', t: 'Source code', u: 'https://github.com/mmkaithwas0609-eng/ProofGraph', d: 'github.com/mmkaithwas0609-eng/ProofGraph' },
+  ];
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  document.getElementById('plinks').innerHTML = links.map((l) => l.u
+    ? `<a class="plink" href="${esc(l.u)}" target="_blank" rel="noreferrer"><small>${esc(l.k)}</small><strong>${esc(l.t)}</strong><span>${esc(l.d)}</span></a>`
+    : `<div class="plink off"><small>${esc(l.k)}</small><strong>${esc(l.t)}</strong><span>${esc(l.d)}</span></div>`).join('');
+
+  const tiers = [['T1 Starter', 3, '5,000', 2999], ['T2 Growth', 10, '25,000', 7999], ['T3 Scale', 25, '1,00,000', 17999], ['T4 Enterprise', 60, '5,00,000', 34999]];
+  const max = 34999;
+  const RATE = 95; // rupees per US dollar
+  document.getElementById('tiers').innerHTML = tiers.map(([n, r, rec, p]) =>
+    `<div class="tier"><strong style="text-align:left">${n}</strong><div class="bar"><i style="width:${Math.max(18, (p / max) * 100)}%"></i><span>${r} reps · ${rec} records</span></div><strong>₹${p.toLocaleString('en-IN')}${n.startsWith('T4') ? '+' : ''}/mo<small style="display:block;font-weight:500;color:var(--sub)">$${Math.round(p / RATE)}${n.startsWith('T4') ? '+' : ''}/mo</small></strong></div>`).join('');
+
+  const use = [[55, '₹33 lakh ($35K)', 'ProofGraph go-to-market: sales hire, pilots, onboarding, cloud', '#ff5a6e'], [30, '₹18 lakh ($19K)', 'Sentinel AI R&D: ML engineer, GPU compute, evaluation data', '#8fa8ff'], [15, '₹9 lakh ($9.5K)', 'Compliance (DPDP, security testing), legal and a buffer', '#94a3b8']];
+  document.getElementById('use').innerHTML = use.map(([pc, a, d, c]) =>
+    `<div><strong>${pc}%</strong><div><div class="ub" style="width:${pc}%;background:${c}"></div><p><b style="color:#fff">${a}</b> · ${d}</p></div></div>`).join('');
+
+  const people = [['Milind Kaithwas', 'Founder & CEO, team lead', '#c8102e'], ['Riddhima Utreja', 'Co-founder', '#1e3a8a'], ['Shreya Upadhyay', 'Co-founder', '#0e7490'], ['Zayd Anees', 'Co-founder', '#7c3aed']];
+  document.getElementById('people').innerHTML = people.map(([n, r, c]) =>
+    `<div class="person"><div class="av" style="background:${c}">${n.split(' ').map((w) => w[0]).join('')}</div><div><strong>${n}</strong><span>${r}</span></div></div>`).join('');
+}
+</script>
+</body>
+</html>
